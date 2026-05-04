@@ -1,10 +1,14 @@
-function SearchBar({ search, setSearch }) {
+
+function SearchBar({ searchTerm, setSearchTerm }) {
   return (
     <input
-      placeholder="Search projects..."
-      value={search}
-      onChange={(e) => setSearch(e.target.value)}
+      type="text"
+      placeholder="Search Projects"
+      value={searchTerm}
+      onChange={(e) => setSearchTerm(e.target.value)}
+      className="search"
     />
   );
 }
+
 export default SearchBar;

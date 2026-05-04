@@ -1,9 +1,9 @@
 function Header() {
   return (
-    <header className="header">
-      <h1>My Portfolio</h1>
-      <p>Showcasing my projects</p>
-    </header>
+    <div className="hero">
+      <h1>Hi, I'm Charity</h1>
+      <p>Software Engineer | React Developer</p>
+    </div>
   );
 }
 
